@@ -1,4 +1,5 @@
-public class Employee {
+// Сщздаем класс
+public class Employee {//
     private static int counter = 0;
     private final int id;
     private String name;

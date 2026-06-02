@@ -1,6 +1,5 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
-public class Main {
+
+   // выводим в консоль
     public static void main(String[] args) {
             EmployeeBook employeeBook = new EmployeeBook();
             System.out.println(employeeBook.addEmployee(new Employee("Ivanov Ivan", 1, 300))); // true

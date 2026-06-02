@@ -1,4 +1,5 @@
-public class EmployeeBook {
+// Создаем класс
+Сpublic class EmployeeBook {
     private Employee[] employees = new Employee[10];
 
     public boolean addEmployee(Employee employee) {
